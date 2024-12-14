@@ -4,6 +4,7 @@
 ScratchText has long been a dream of mine, so I hope that it fulfils some of your dreams as well 😊
 
 Table of Contents:
-Home
+[Home](https://github.com/B1j2754/v2.ScratchText/wiki/Home)
+[Supported Blocks](https://github.com/B1j2754/v2.ScratchText/wiki/Supported-Blocks)
 Syntax + Block Types
 Supported Blocks Page
