@@ -7,4 +7,4 @@ Table of Contents:\
 [Home](https://github.com/B1j2754/v2.ScratchText/wiki/Home)\
 [Supported Blocks](https://github.com/B1j2754/v2.ScratchText/wiki/Supported-Blocks)\
 [Program Examples](https://github.com/B1j2754/v2.ScratchText/wiki/Examples)\
-Syntax + Block Types
+[Syntax + Block Types + How to write](https://github.com/B1j2754/v2.ScratchText/wiki/Syntax-‐-How-to-Write-in-ScratchText)
