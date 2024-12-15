@@ -1,138 +1,18 @@
 # Supported Blocks
 
 ## Table of Contents
-1. [Internal Blocks](#internal)
-2. [Motion Blocks](#motion)
-3. [Looks Blocks](#looks)
-4. [Sounds Blocks](#sounds)
-5. [Events Blocks](#events)
-6. [Control Blocks](#control)
-7. [Sensing Blocks](#sensing)
-8. [Operator Blocks](#operators)
-9. [Variable Blocks](#variables)
-10. [List Blocks](#lists)
-11. [Pen Blocks](#pen)
+1. [Motion Blocks](#motion)
+2. [Looks Blocks](#looks)
+3. [Sounds Blocks](#sounds)
+4. [Events Blocks](#events)
+5. [Control Blocks](#control)
+6. [Sensing Blocks](#sensing)
+7. [Operator Blocks](#operators)
+8. [Variable Blocks](#variables)
+9. [List Blocks](#lists)
+10. [Pen Blocks](#pen)
+11. [Internal Blocks](#internal)
 
-## Internal
-### goto_menu
-- Opcode: motion_goto_menu
-- Type: reporter
-- Inputs:
-  1. Fields[to]
-- Example:
-```
-goto_menu(f.to)
-```
-
-### glideto_menu
-- Opcode: motion_glideto_menu
-- Type: reporter
-- Inputs:
-  1. Fields[to]
-- Example:
-```
-glideto_menu(f.to)
-```
-
-### point_towards_menu
-- Opcode: motion_pointtowards_menu
-- Type: reporter
-- Inputs:
-  1. Fields[towards]
-- Example:
-```
-point_towards_menu(f.towards)
-```
-
-### costume_menu
-- Opcode: looks_costume
-- Type: reporter
-- Inputs:
-  1. Fields[costume]
-- Example:
-```
-costume_menu(f.costume)
-```
-
-### backdrop_menu
-- Opcode: looks_backdrops
-- Type: reporter
-- Inputs:
-  1. Fields[backdrop]
-- Example:
-```
-backdrop_menu(f.backdrop)
-```
-
-### sound_menu
-- Opcode: sounds_sounds_menu
-- Type: reporter
-- Inputs:
-  1. Fields[sound_menu]
-- Example:
-```
-sound_menu(f.sound_menu)
-```
-
-### clone_menu
-- Opcode: control_create_clone_of_menu
-- Type: reporter
-- Inputs:
-  1. Fields[clone_option]
-- Example:
-```
-clone_menu(f.clone_option)
-```
-
-### touching_menu
-- Opcode: sensing_touchingobjectmenu
-- Type: reporter
-- Inputs:
-  1. Fields[touchingobjectmenu]
-- Example:
-```
-touching_menu(f.touchingobjectmenu)
-```
-
-### distance_menu
-- Opcode: sensing_distancetomenu
-- Type: reporter
-- Inputs:
-  1. Fields[distancetomenu]
-- Example:
-```
-distance_menu(f.distancetomenu)
-```
-
-### key_menu
-- Opcode: sensing_keyoptions
-- Type: reporter
-- Inputs:
-  1. Fields[key_option]
-- Example:
-```
-key_menu(f.key_option)
-```
-
-### sensingobj_menu
-- Opcode: sensing_of_object_menu
-- Type: reporter
-- Inputs:
-  1. Fields[object]
-- Example:
-```
-sensingobj_menu(f.object)
-```
-
-### pen_menu
-- Opcode: pen_menu_colorParam
-- Type: reporter
-- Inputs:
-  1. Fields[colorParam]
-- Example:
-```
-pen_menu(f.colorParam)
-```
 
 <hr>
 
@@ -1546,4 +1426,128 @@ changePenSize(i.size)
 - Example:
 ```
 setPenSize(i.size)
+```
+
+<hr>
+
+## Internal
+### NOTE: These are not to be used. These are just here for documentation
+### goto_menu
+- Opcode: motion_goto_menu
+- Type: reporter
+- Inputs:
+  1. Fields[to]
+- Example:
+```
+goto_menu(f.to)
+```
+
+### glideto_menu
+- Opcode: motion_glideto_menu
+- Type: reporter
+- Inputs:
+  1. Fields[to]
+- Example:
+```
+glideto_menu(f.to)
+```
+
+### point_towards_menu
+- Opcode: motion_pointtowards_menu
+- Type: reporter
+- Inputs:
+  1. Fields[towards]
+- Example:
+```
+point_towards_menu(f.towards)
+```
+
+### costume_menu
+- Opcode: looks_costume
+- Type: reporter
+- Inputs:
+  1. Fields[costume]
+- Example:
+```
+costume_menu(f.costume)
+```
+
+### backdrop_menu
+- Opcode: looks_backdrops
+- Type: reporter
+- Inputs:
+  1. Fields[backdrop]
+- Example:
+```
+backdrop_menu(f.backdrop)
+```
+
+### sound_menu
+- Opcode: sounds_sounds_menu
+- Type: reporter
+- Inputs:
+  1. Fields[sound_menu]
+- Example:
+```
+sound_menu(f.sound_menu)
+```
+
+### clone_menu
+- Opcode: control_create_clone_of_menu
+- Type: reporter
+- Inputs:
+  1. Fields[clone_option]
+- Example:
+```
+clone_menu(f.clone_option)
+```
+
+### touching_menu
+- Opcode: sensing_touchingobjectmenu
+- Type: reporter
+- Inputs:
+  1. Fields[touchingobjectmenu]
+- Example:
+```
+touching_menu(f.touchingobjectmenu)
+```
+
+### distance_menu
+- Opcode: sensing_distancetomenu
+- Type: reporter
+- Inputs:
+  1. Fields[distancetomenu]
+- Example:
+```
+distance_menu(f.distancetomenu)
+```
+
+### key_menu
+- Opcode: sensing_keyoptions
+- Type: reporter
+- Inputs:
+  1. Fields[key_option]
+- Example:
+```
+key_menu(f.key_option)
+```
+
+### sensingobj_menu
+- Opcode: sensing_of_object_menu
+- Type: reporter
+- Inputs:
+  1. Fields[object]
+- Example:
+```
+sensingobj_menu(f.object)
+```
+
+### pen_menu
+- Opcode: pen_menu_colorParam
+- Type: reporter
+- Inputs:
+  1. Fields[colorParam]
+- Example:
+```
+pen_menu(f.colorParam)
 ```
