@@ -5,6 +5,8 @@
 2. [Stack Blocks](#stack-blocks)
 3. [C Blocks](#c-blocks)
 4. [Cap Blocks](#cap-blocks)
+   - 4.1 [Generic C blocks](#generic-c-blocks)
+   - 4.2 [If-else blocks](#if-else-blocks)
 5. [Reporter Blocks](#reporter-blocks)
    - 5.1 [Reporter inside C block](#reporter-inside-c-block)
    - 5.2 [Reporter inside Hat block](#reporter-inside-hat-block)
@@ -29,10 +31,30 @@ stack_block_name(arguments if any)
 ```
 
 ## C Blocks
+#### Generic C blocks:
 C blocks are blocks that contain other blocks inside of them for some processing. C blocks include "if" "forever" and "for" blocks, among many others. They allow you to put blocks inside others, similar to any other programming language.\
 These blocks are used as such:
 ```
 c_name (arguments if any) {
+    ...
+}
+```
+### If-else Blocks
+A subset of C blocks, if else blocks are a little special, having 2 ways to write them in ScratchText.
+#### 1st way
+```
+if(condition) {
+    ...
+} else {
+    ...
+}
+```
+#### 2nd way
+```
+if(condition) {
+    ...
+}
+else {
     ...
 }
 ```
